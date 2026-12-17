@@ -1,0 +1,28 @@
+/* Teardown canvas · generated from tokens.json */
+:root {
+  --paper: #F1EFEA;   /* The canvas. Every piece sits on paper. */
+  --paper-dot: #C9C5BC;   /* The 36 px dot grid on the paper. */
+  --ink: #121212;   /* Headlines, the why card, body text. */
+  --ink-soft: #4A4740;   /* Footer and secondary text. */
+  --muted: #6B675E;   /* Small print, labels. */
+  --white: #FFFFFF;   /* Screenshots, comment bubbles, cards. */
+  --marker: #E5322D;   /* A problem. Rings, arrows, red stamps. Never for decoration. */
+  --lime: #D4FF3A;   /* The key words. Highlighter behind headlines, the kicker on the why card. */
+  --cobalt: #2440FF;   /* Shareef's answer: 'my version' tags, his fix, links. */
+  --good: #17733A;   /* What works: ticks, green stamps, good chips (on good-bg). */
+  --good-bg: #E3F6E8;   /* Background of good chips. */
+  --warn: #9A5B00;   /* Not great, not broken: amber chips (on warn-bg). */
+  --warn-bg: #FFF1D6;   /* Background of amber chips. */
+  --sticky: #FFE14D;   /* Shareef's handwritten notes. */
+  --sticky-fair: #DCEBFF;   /* The 'to be fair' note: credit given to a brand. */
+  --tape: rgba(240,228,196,.82);   /* Masking tape holding screenshots. */
+  --font-display: -apple-system, 'SF Pro Display', 'Inter', system-ui, sans-serif;
+  --font-text: -apple-system, 'SF Pro Text', 'Inter', system-ui, sans-serif;
+  --font-hand: 'Bradley Hand', 'Noteworthy', 'Caveat', cursive;
+  --grid: 8px;
+  --margin: 80px;
+  --dot-grid: 36px;
+  --radius-screen: 18px;
+  --radius-card: 22px;
+  --radius-pill: 999px;
+}
